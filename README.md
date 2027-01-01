@@ -4,6 +4,20 @@ A live multiplayer word game where friends hide letters, sabotage each other and
 
 **Play it:** https://letterlock-theta.vercel.app
 
+## Screenshots
+
+**Landing page**
+
+![LetterLock landing page](docs/screenshots/letterlock-landing.png)
+
+**Lobby:** share an invite link or QR code, add bots, and choose to play or just host.
+
+![LetterLock lobby](docs/screenshots/letterlock-lobby.png)
+
+**Gameplay:** a Classic round. Type a word that fits the prompt before the timer runs out.
+
+![LetterLock gameplay](docs/screenshots/letterlock-gameplay.png)
+
 ## What it is
 
 LetterLock is a real-time word game for game nights. Players join a room from any device, pick a hero and a class, and battle with words. Everyone sees the game update live.
