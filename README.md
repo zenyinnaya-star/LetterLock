@@ -6,6 +6,10 @@ A live multiplayer word game where friends hide letters, sabotage each other and
 
 ## Screenshots
 
+**Pick a world:** the same lock in four settings: bank, saloon, castle and interrogation room.
+
+![LetterLock worlds](docs/screenshots/letterlock-worlds.jpg)
+
 **Landing page**
 
 ![LetterLock landing page](docs/screenshots/letterlock-landing.png)
